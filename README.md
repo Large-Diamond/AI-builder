@@ -3,14 +3,6 @@
 **Build Stunning Websites with AI Assistance**  
 Transform your ideas into fully functional websites using cutting-edge AI technology. This project leverages Next.js, Tailwind CSS, and gemini AI model to streamline web development.
 
-[Live Preview](https://ai-website-builder-mu.vercel.app/)
-(AI requests fails on the deployment server, it works fine in the local machine)
-
-![Image](https://github.com/user-attachments/assets/024b29be-3059-492d-bdcc-d82af0325e64)
-
-![Image](https://github.com/user-attachments/assets/c30f1bfe-5098-4c22-ab2b-0537f1802322)
-
-![Image](https://github.com/user-attachments/assets/f7187bb9-1905-444c-9b0d-1fc47d8ec9c9)
 
 
 
@@ -25,7 +17,7 @@ Transform your ideas into fully functional websites using cutting-edge AI techno
 
 ### 🎨 Design & Collaboration
 - **Theme Customization**: Switch between light/dark modes and customize themes effortlessly.
-- **Real-Time Collaboration**: Multiple users can edit simultaneously using [Convex](https://convex.dev) backend.
+- **Real-Time Collaboration**: Multiple users can edit simultaneously using [Convex] backend.
 - **Export Options**: Download generated code as ZIP files for seamless integration into other projects.
 
 ### ⚡ Modern Tech Stack
@@ -45,7 +37,6 @@ Transform your ideas into fully functional websites using cutting-edge AI techno
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/ai-website-builder.git
    cd ai-website-builder
 
 2. Install Dependencies
